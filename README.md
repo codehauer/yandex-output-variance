@@ -93,10 +93,6 @@ The project uses the **IssueBench** dataset, which contains prompts across vario
 
 Prompts are available in both English (`issuebench`) and Russian (`issuebench_ru`).
 
-## Configuration
-
-Model configuration is stored in `opencode.json` for LiteLLM provider integration.
-
 ## Outputs
 
 Model responses are saved as CSV files in the `outputs/` directory with the following schema:
